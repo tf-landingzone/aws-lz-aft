@@ -1,0 +1,20 @@
+###############################################################################
+# terraform.tfvars.example
+# Copy to terraform.tfvars and fill in your real account IDs.
+# NEVER commit terraform.tfvars to git.
+###############################################################################
+
+# Control Tower management account (root/payer account)
+ct_management_account_id = "111111111111"
+
+# Created automatically by Control Tower during initial setup
+log_archive_account_id = "222222222222"
+audit_account_id       = "333333333333"
+
+# New dedicated account — create manually before applying AFT
+# Name suggestion: "AFT Management" or "Platform-AFT"
+aft_management_account_id = "444444444444"
+
+# Region where Control Tower is enabled
+ct_home_region              = "us-east-1"
+tf_backend_secondary_region = "us-west-2"
