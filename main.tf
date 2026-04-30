@@ -28,13 +28,13 @@ terraform {
   }
 
   # After 00-bootstrap in aws-lz-platform creates the state bucket, use:
-  # backend "s3" {
-  #   bucket         = "acme-lz-terraform-state"
-  #   key            = "aft/terraform.tfstate"
-  #   region         = "us-east-1"
-  #   dynamodb_table = "acme-lz-terraform-locks"
-  #   encrypt        = true
-  # }
+  backend "s3" {
+    bucket         = "acme-lz-terraform-state"
+    key            = "aft/terraform.tfstate"
+    region         = "us-east-1"
+    dynamodb_table = "acme-lz-terraform-locks"
+    encrypt        = true
+  }
 }
 
 provider "aws" {
